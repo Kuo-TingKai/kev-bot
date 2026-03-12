@@ -1,0 +1,9 @@
+# Miniconda 環境：conda env create -f environment.yml
+name: mybot
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python>=3.8,<3.13
+  - pybullet
+  - numpy

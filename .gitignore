@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+venv/
+.venv/
+env/
+
+# IDE / OS
+.idea/
+.DS_Store
+*.swp
+.env
+.env.local
+
+# Installer (large)
+Miniconda*.sh
+Anaconda*.sh
